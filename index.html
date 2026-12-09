@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FURNIVO — Design Your Space. Live Your Style.</title>
+  <meta name="description" content="FURNIVO crafts timeless luxury furniture including bespoke sofas, solid wood beds, dining tables, wardrobes, office furniture, and modern TV units.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo/furnivo-icon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" aria-label="FURNIVO Home">
+        <img src="assets/images/logo/furnivo-logo.svg" alt="FURNIVO Logo">
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="primaryNav" class="nav-menu" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link is-active">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+
+        <div class="nav-item nav-item--dropdown">
+          <button
+            type="button"
+            class="nav-link services-toggle"
+            aria-expanded="false"
+            aria-haspopup="true"
+            aria-controls="servicesDropdown"
+          >
+            <span>Products</span>
+            <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <ul id="servicesDropdown" class="dropdown-menu" role="menu">
+            <li role="none">
+              <a href="services/sofas.html" class="dropdown-item" role="menuitem">
+                <img src="assets/images/sofas/aurelia-linen-sectional.jpg" alt="Sofas">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Sofas</strong>
+                  <span class="dropdown-item-desc">Sectionals, velvet sofas &amp; loveseats</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="services/beds.html" class="dropdown-item" role="menuitem">
+                <img src="assets/images/beds/solis-walnut-platform-bed.jpg" alt="Beds">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Beds</strong>
+                  <span class="dropdown-item-desc">Walnut platforms &amp; bouclé suites</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="services/dining-tables.html" class="dropdown-item" role="menuitem">
+                <img src="assets/images/dining-tables/palazzo-travertine-table.jpg" alt="Dining Tables">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Dining Tables</strong>
+                  <span class="dropdown-item-desc">Smoked oak &amp; stone dining sets</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="services/wardrobes.html" class="dropdown-item" role="menuitem">
+                <img src="assets/images/wardrobes/monarch-sliding-wardrobe.jpg" alt="Wardrobes">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Wardrobes</strong>
+                  <span class="dropdown-item-desc">Sliding doors &amp; walk-in closets</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="services/office-furniture.html" class="dropdown-item" role="menuitem">
+                <img src="assets/images/office-furniture/sovereign-executive-desk.jpg" alt="Office Furniture">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Office Furniture</strong>
+                  <span class="dropdown-item-desc">Executive desks &amp; ergonomic chairs</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="services/tv-units.html" class="dropdown-item" role="menuitem">
+                <img src="assets/images/tv-units/lumina-floating-tv-console.jpg" alt="TV Units">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">TV Units</strong>
+                  <span class="dropdown-item-desc">Floating consoles &amp; media walls</span>
+                </span>
+              </a>
+            </li>
+            <li class="dropdown-bottom-row" role="none">
+              <a href="services/all-products.html" class="dropdown-all-banner" role="menuitem">
+                <strong>All Products</strong>
+                <span>Browse our complete furniture collection across every room, wood finish, and upholstery.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <a href="contact.html" class="nav-link">Contact Us</a>
+                <button type="button" class="cart-trigger" aria-label="Open shopping cart" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+            <path d="M3 6h18"></path>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-label">Cart</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a href="login.html" class="nav-link nav-link--login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <img
+        src="assets/images/home/hero-living-room.jpg"
+        alt="Luxury sunlit living room featuring a cream bouclé sectional sofa and dark walnut coffee table"
+        class="hero-bg"
+      >
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="hero-tagline">Design Your Space. Live Your Style.</span>
+        <h1 class="hero-title">Transform Your Home with Timeless Furniture</h1>
+        <p class="hero-description">
+          FURNIVO brings architectural warmth and heirloom craftsmanship into modern residences. From hand-upholstered sofas and solid walnut beds to tailored wardrobes and sculptural dining tables, every piece is designed to elevate daily living.
+        </p>
+        <div class="hero-actions">
+          <a href="services/all-products.html" class="btn btn--gold">Explore Products</a>
+          <a href="#collections" class="btn btn--outline-light">Explore Collection</a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="hero-metric">
+            <strong>6 Signature</strong>
+            <span>Curated Interior Categories</span>
+          </div>
+          <div class="hero-metric">
+            <strong>100% Solid</strong>
+            <span>Kiln-Dried Hardwood Frames</span>
+          </div>
+          <div class="hero-metric">
+            <strong>10-Year</strong>
+            <span>Structural Craft Warranty</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Six Core Collections -->
+    <section id="collections" class="section section--tint">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="eyebrow">Curated Categories</span>
+            <h2 class="section-heading">Furniture Crafted for Every Room</h2>
+          </div>
+          <p class="section-lead">
+            Explore our six specialized collections designed with balanced proportions, natural hardwoods, and tactile fabrics.
+          </p>
+        </div>
+
+        <div class="categories-grid">
+          <a href="services/sofas.html" class="category-card">
+            <div class="category-card-icon">
+              <img src="assets/icons/sofa.svg" alt="" aria-hidden="true">
+            </div>
+            <div>
+              <h3 class="category-card-title">Sofas</h3>
+              <p class="category-card-meta">Modular sectionals, velvet 3-seaters &amp; lounge loveseats</p>
+            </div>
+          </a>
+
+          <a href="services/beds.html" class="category-card">
+            <div class="category-card-icon">
+              <img src="assets/icons/bed.svg" alt="" aria-hidden="true">
+            </div>
+            <div>
+              <h3 class="category-card-title">Beds</h3>
+              <p class="category-card-meta">Walnut platforms, bouclé wingbacks &amp; canopy frames</p>
+            </div>
+          </a>
+
+          <a href="services/dining-tables.html" class="category-card">
+            <div class="category-card-icon">
+              <img src="assets/icons/dining-table.svg" alt="" aria-hidden="true">
+            </div>
+            <div>
+              <h3 class="category-card-title">Dining Tables</h3>
+              <p class="category-card-meta">Smoked oak, honed travertine &amp; extendable silhouettes</p>
+            </div>
+          </a>
+
+          <a href="services/wardrobes.html" class="category-card">
+            <div class="category-card-icon">
+              <img src="assets/icons/wardrobe.svg" alt="" aria-hidden="true">
+            </div>
+            <div>
+              <h3 class="category-card-title">Wardrobes</h3>
+              <p class="category-card-meta">Fluted sliding doors, walk-in closets &amp; hinged armoires</p>
+            </div>
+          </a>
+
+          <a href="services/office-furniture.html" class="category-card">
+            <div class="category-card-icon">
+              <img src="assets/icons/office-furniture.svg" alt="" aria-hidden="true">
+            </div>
+            <div>
+              <h3 class="category-card-title">Office Furniture</h3>
+              <p class="category-card-meta">Executive desks, ergonomic leather seating &amp; bookcases</p>
+            </div>
+          </a>
+
+          <a href="services/tv-units.html" class="category-card">
+            <div class="category-card-icon">
+              <img src="assets/icons/tv-unit.svg" alt="" aria-hidden="true">
+            </div>
+            <div>
+              <h3 class="category-card-title">TV Units</h3>
+              <p class="category-card-meta">Floating walnut consoles, lowboards &amp; media walls</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Furniture Products -->
+    <section id="featured-products" class="section">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Signature Selection</span>
+          <h2 class="section-heading">Featured Furniture Pieces</h2>
+          <p class="section-lead">
+            Handpicked focal pieces from our latest studio releases, crafted for enduring comfort and refined aesthetics.
+          </p>
+        </div>
+
+        <div class="products-grid">
+          <!-- Featured 1: Sofa -->
+          <a href="services/sofas.html" class="product-card product-card--link">
+            <div class="product-media">
+              <img src="assets/images/sofas/aurelia-linen-sectional.jpg" alt="Aurelia Linen Sectional Sofa">
+              <span class="product-badge">Sofas</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Aurelia Linen Sectional</h3>
+              <p class="product-description">
+                Deep-seated modular L-shaped sofa upholstered in breathable cream bouclé linen with a warm walnut plinth.
+              </p>
+              <div class="product-price-row">
+                <span class="product-price-label">Starting Price</span>
+                <span class="product-price">₹2,850</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Featured 2: Bed -->
+          <a href="services/beds.html" class="product-card product-card--link">
+            <div class="product-media">
+              <img src="assets/images/beds/solis-walnut-platform-bed.jpg" alt="Solis Walnut Platform Bed">
+              <span class="product-badge">Beds</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Solis Walnut Platform Bed</h3>
+              <p class="product-description">
+                Low-profile king frame in hand-oiled American walnut paired with tailored cream linen headboard panels.
+              </p>
+              <div class="product-price-row">
+                <span class="product-price-label">Starting Price</span>
+                <span class="product-price">₹2,490</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Featured 3: Dining Table -->
+          <a href="services/dining-tables.html" class="product-card product-card--link">
+            <div class="product-media">
+              <img src="assets/images/dining-tables/palazzo-travertine-table.jpg" alt="Palazzo Round Dining Table">
+              <span class="product-badge">Dining Tables</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Palazzo Round Dining Table</h3>
+              <p class="product-description">
+                Round sculpted dining table anchored by a dark pedestal base and generous room for six guests.
+              </p>
+              <div class="product-price-row">
+                <span class="product-price-label">Starting Price</span>
+                <span class="product-price">₹3,150</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Featured 4: Wardrobe -->
+          <a href="services/wardrobes.html" class="product-card product-card--link">
+            <div class="product-media">
+              <img src="assets/images/wardrobes/monarch-sliding-wardrobe.jpg" alt="Monarch Sliding Wardrobe">
+              <span class="product-badge">Wardrobes</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Monarch Sliding Wardrobe</h3>
+              <p class="product-description">
+                Floor-to-ceiling storage featuring fluted dark walnut doors, bronze glass accents, and custom interior bays.
+              </p>
+              <div class="product-price-row">
+                <span class="product-price-label">Starting Price</span>
+                <span class="product-price">₹3,680</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Featured 5: Office Furniture -->
+          <a href="services/office-furniture.html" class="product-card product-card--link">
+            <div class="product-media">
+              <img src="assets/images/office-furniture/sovereign-executive-desk.jpg" alt="Sovereign Executive Desk">
+              <span class="product-badge">Office Furniture</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Sovereign Executive Desk</h3>
+              <p class="product-description">
+                Statement study desk crafted from dark walnut with leather inlay and concealed brass cable management.
+              </p>
+              <div class="product-price-row">
+                <span class="product-price-label">Starting Price</span>
+                <span class="product-price">₹1,980</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Featured 6: TV Unit -->
+          <a href="services/tv-units.html" class="product-card product-card--link">
+            <div class="product-media">
+              <img src="assets/images/tv-units/lumina-floating-tv-console.jpg" alt="Lumina Oak Media Console">
+              <span class="product-badge">TV Units</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Lumina Oak Media Console</h3>
+              <p class="product-description">
+                Clean-lined natural oak and matte cream media console with overhead LED-lit display shelf.
+              </p>
+              <div class="product-price-row">
+                <span class="product-price-label">Starting Price</span>
+                <span class="product-price">₹1,640</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose FURNIVO -->
+    <section class="section section--beige">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">The FURNIVO Standard</span>
+          <h2 class="section-heading">Why Choose FURNIVO</h2>
+          <p class="section-lead">
+            Every design balances timeless architectural geometry with enduring comfort, sustainable timber, and attentive client care.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-num">01</div>
+            <h3 class="feature-title">Heirloom Hardwood Craft</h3>
+            <p class="feature-text">
+              Kiln-dried American walnut, smoked oak, and precision mortise-and-tenon joinery built to last generations.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-num">02</div>
+            <h3 class="feature-title">Tailored Upholstery</h3>
+            <p class="feature-text">
+              Curated performance linens, Belgian bouclé, and full-grain leathers chosen for tactile luxury and stain resistance.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-num">03</div>
+            <h3 class="feature-title">Direct Consultation</h3>
+            <p class="feature-text">
+              Connect effortlessly with our interior specialists via instant WhatsApp enquiry for dimensions and custom finishes.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-num">04</div>
+            <h3 class="feature-title">White-Glove Installation</h3>
+            <p class="feature-text">
+              Scheduled in-room placement, careful assembly, and complete packaging removal backed by a 10-year structural guarantee.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Client Stories</span>
+          <h2 class="section-heading">Trusted by Discerning Homes</h2>
+          <p class="section-lead">
+            Hear from homeowners and interior architects who furnished their residences with FURNIVO collections.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="testimonial-quote">
+                &ldquo;The Aurelia sectional transformed our entire living area. The cream bouclé fabric feels remarkably plush yet holds its tailored silhouette effortlessly.&rdquo;
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <strong>Elena &amp; Marcus Vance</strong>
+              <span>Living Room Collection &middot; Private Residence</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="testimonial-quote">
+                &ldquo;From custom walnut stain advice over WhatsApp to white-glove installation of our dining table and wardrobe, FURNIVO delivered true boutique quality.&rdquo;
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <strong>Nadia Kapoor</strong>
+              <span>Principal Designer &middot; Studio Atelier</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="testimonial-quote">
+                &ldquo;We furnished both our primary suite and home study with FURNIVO. The Sovereign desk and Solis bed share an unmistakable warmth and solid build.&rdquo;
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <strong>Daniel Mercer</strong>
+              <span>Bedroom &amp; Office Suite &middot; Verified Client</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call-To-Action Section -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-box">
+          <img
+            src="assets/images/home/showroom-cta.jpg"
+            alt="FURNIVO luxury furniture showroom gallery with walnut sideboard and cream lounge chairs"
+            class="cta-box-bg"
+          >
+          <div class="cta-box-overlay"></div>
+          <div class="cta-box-content">
+            <span class="eyebrow">Bespoke Guidance</span>
+            <h2>Ready to Curate Your Signature Space?</h2>
+            <p>
+              Share your room dimensions, preferred category, or finish samples with our team and start a direct WhatsApp consultation today.
+            </p>
+            <div class="hero-actions">
+              <a href="contact.html" class="btn btn--gold">Send an Enquiry</a>
+              <a href="about.html" class="btn btn--outline-light">Our Story</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" aria-label="FURNIVO Home">
+            <img src="assets/images/logo/furnivo-logo-light.svg" alt="FURNIVO Logo">
+          </a>
+          <p class="footer-tagline">Design Your Space. Live Your Style.</p>
+          <p class="footer-about">
+            Architectural furniture crafted from sustainably harvested hardwoods, natural stone, and tailored European textiles.
+          </p>
+          <div class="social-links" aria-label="Social Media">
+            <a href="https://www.youtube.com/@furnivo-living" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="FURNIVO on YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/>
+              </svg>
+            </a>
+            <a href="https://www.facebook.com/furnivo.living" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="FURNIVO on Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/furnivo.living" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="FURNIVO on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="login.html">User Login</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Our Products</h3>
+          <ul class="footer-links">
+            <li><a href="services/all-products.html">All Products</a></li>
+            <li><a href="services/sofas.html">Sofas</a></li>
+            <li><a href="services/beds.html">Beds</a></li>
+            <li><a href="services/dining-tables.html">Dining Tables</a></li>
+            <li><a href="services/wardrobes.html">Wardrobes</a></li>
+            <li><a href="services/office-furniture.html">Office Furniture</a></li>
+            <li><a href="services/tv-units.html">TV Units</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Showroom Location</h3>
+          <div class="footer-location">
+            <p><strong>FURNIVO Flagship Gallery</strong><br>418 Heritage Design Boulevard, Suite 102<br>Design District, Metro City 560001</p>
+            <p><strong>Showroom Hours</strong><br>Mon &ndash; Sat: 10:00 AM &ndash; 8:00 PM<br>Sunday: 11:00 AM &ndash; 6:00 PM</p>
+            <p><strong>Concierge</strong><br><span aria-hidden="true">&#128231;</span> <a href="mailto:jabakingson17@gmail.com">jabakingson17@gmail.com</a><br><span aria-hidden="true">&#128222;</span> <a href="tel:8760114592">8760114592</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 FURNIVO. All rights reserved.</p>
+        <p>Design Your Space. Live Your Style.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

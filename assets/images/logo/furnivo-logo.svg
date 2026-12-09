@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 64" width="250" height="64" role="img" aria-labelledby="furnivoLogoTitle">
+  <title id="furnivoLogoTitle">FURNIVO — Design Your Space. Live Your Style.</title>
+  <!-- Architectural Roof + Sofa Emblem -->
+  <g transform="translate(4, 4)">
+    <!-- Subtle warm beige arch/backplate -->
+    <rect x="2" y="2" width="52" height="52" rx="12" fill="#E9DDCC" fill-opacity="0.45" stroke="#C49A55" stroke-width="1.2"/>
+    <!-- Minimal House Roof -->
+    <path d="M11 26 L28 11 L45 26" fill="none" stroke="#C49A55" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Roof Peak Gold Accent -->
+    <circle cx="28" cy="11" r="1.8" fill="#C49A55"/>
+    <!-- Minimalist Designer Sofa Silhouette -->
+    <!-- Sofa Backrest -->
+    <path d="M16 28 C16 25.8 17.8 24 20 24 L36 24 C38.2 24 40 25.8 40 28 L40 34 L16 34 Z" fill="#4B3026"/>
+    <!-- Left & Right Armrests -->
+    <rect x="12" y="29" width="5.5" height="11" rx="2.5" fill="#4B3026" stroke="#FAF7F2" stroke-width="0.9"/>
+    <rect x="38.5" y="29" width="5.5" height="11" rx="2.5" fill="#4B3026" stroke="#FAF7F2" stroke-width="0.9"/>
+    <!-- Seat Cushion -->
+    <rect x="16.5" y="33" width="23" height="6.5" rx="2" fill="#C49A55"/>
+    <line x1="28" y1="33.5" x2="28" y2="39" stroke="#FAF7F2" stroke-width="1" stroke-linecap="round"/>
+    <!-- Tapered Wooden Legs -->
+    <path d="M16 40 L14.5 45 M40 40 L41.5 45" stroke="#4B3026" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Base Shadow Line -->
+    <line x1="12" y1="45.5" x2="44" y2="45.5" stroke="#C49A55" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.7"/>
+  </g>
+  <!-- Brand Wordmark -->
+  <text x="68" y="35" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', serif" font-size="25" font-weight="700" letter-spacing="4.5" fill="#4B3026">FURNIVO</text>
+  <!-- Decorative Gold Rule & Sub-label -->
+  <line x1="69" y1="42" x2="104" y2="42" stroke="#C49A55" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="110" y="45.5" font-family="'Segoe UI', Arial, sans-serif" font-size="7.5" font-weight="600" letter-spacing="2.4" fill="#7B6254">LIVING STUDIO</text>
+</svg>

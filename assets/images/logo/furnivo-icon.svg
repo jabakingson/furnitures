@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="FURNIVO Icon">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#4B3026"/>
+  <rect x="6" y="6" width="52" height="52" rx="12" fill="none" stroke="#C49A55" stroke-width="1.4"/>
+  <path d="M14 29 L32 13 L50 29" fill="none" stroke="#C49A55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19 31 C19 28.8 20.8 27 23 27 L41 27 C43.2 27 45 28.8 45 31 L45 37 L19 37 Z" fill="#E9DDCC"/>
+  <rect x="14.5" y="32" width="6" height="11.5" rx="2.5" fill="#E9DDCC" stroke="#4B3026" stroke-width="1"/>
+  <rect x="43.5" y="32" width="6" height="11.5" rx="2.5" fill="#E9DDCC" stroke="#4B3026" stroke-width="1"/>
+  <rect x="19.5" y="36" width="25" height="7" rx="2" fill="#C49A55"/>
+  <path d="M19 43.5 L17.5 49 M45 43.5 L46.5 49" stroke="#E9DDCC" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

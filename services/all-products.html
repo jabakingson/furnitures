@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Products | FURNIVO — Design Your Space. Live Your Style.</title>
+  <meta name="description" content="Browse the complete FURNIVO collection across Sofas, Beds, Dining Tables, Wardrobes, Office Furniture, and TV Units.">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo/furnivo-icon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="../index.html" class="brand-logo" aria-label="FURNIVO Home">
+        <img src="../assets/images/logo/furnivo-logo.svg" alt="FURNIVO Logo">
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="primaryNav" class="nav-menu" aria-label="Primary Navigation">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../about.html" class="nav-link">About Us</a>
+
+        <div class="nav-item nav-item--dropdown">
+          <button
+            type="button"
+            class="nav-link services-toggle is-active"
+            aria-expanded="false"
+            aria-haspopup="true"
+            aria-controls="servicesDropdown"
+          >
+            <span>Products</span>
+            <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <ul id="servicesDropdown" class="dropdown-menu" role="menu">
+            <li role="none">
+              <a href="sofas.html" class="dropdown-item" role="menuitem">
+                <img src="../assets/images/sofas/aurelia-linen-sectional.jpg" alt="Sofas">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Sofas</strong>
+                  <span class="dropdown-item-desc">Sectionals, velvet sofas &amp; loveseats</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="beds.html" class="dropdown-item" role="menuitem">
+                <img src="../assets/images/beds/solis-walnut-platform-bed.jpg" alt="Beds">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Beds</strong>
+                  <span class="dropdown-item-desc">Walnut platforms &amp; bouclé suites</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="dining-tables.html" class="dropdown-item" role="menuitem">
+                <img src="../assets/images/dining-tables/palazzo-travertine-table.jpg" alt="Dining Tables">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Dining Tables</strong>
+                  <span class="dropdown-item-desc">Smoked oak &amp; stone dining sets</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="wardrobes.html" class="dropdown-item" role="menuitem">
+                <img src="../assets/images/wardrobes/monarch-sliding-wardrobe.jpg" alt="Wardrobes">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Wardrobes</strong>
+                  <span class="dropdown-item-desc">Sliding doors &amp; walk-in closets</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="office-furniture.html" class="dropdown-item" role="menuitem">
+                <img src="../assets/images/office-furniture/sovereign-executive-desk.jpg" alt="Office Furniture">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Office Furniture</strong>
+                  <span class="dropdown-item-desc">Executive desks &amp; ergonomic chairs</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="tv-units.html" class="dropdown-item" role="menuitem">
+                <img src="../assets/images/tv-units/lumina-floating-tv-console.jpg" alt="TV Units">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">TV Units</strong>
+                  <span class="dropdown-item-desc">Floating consoles &amp; media walls</span>
+                </span>
+              </a>
+            </li>
+            <li class="dropdown-bottom-row" role="none">
+              <a href="all-products.html" class="dropdown-all-banner is-active" role="menuitem">
+                <strong>All Products</strong>
+                <span>Browse our complete furniture collection across every room, wood finish, and upholstery.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <a href="../contact.html" class="nav-link">Contact Us</a>
+        <button type="button" class="cart-trigger" aria-label="Open shopping cart" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+            <path d="M3 6h18"></path>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-label">Cart</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a href="../login.html" class="nav-link nav-link--login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Products</span>
+          <span aria-hidden="true">/</span>
+          <span>View All</span>
+        </nav>
+        <h1 class="page-banner-title">All Furniture Products</h1>
+        <p class="page-banner-subtitle">
+          Explore every signature piece across Sofas, Beds, Dining Tables, Wardrobes, Office Furniture, and TV Units.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter products by category">
+          <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">All (18)</button>
+          <button type="button" class="filter-pill" data-filter="Sofas" aria-pressed="false">Sofas</button>
+          <button type="button" class="filter-pill" data-filter="Beds" aria-pressed="false">Beds</button>
+          <button type="button" class="filter-pill" data-filter="Dining Tables" aria-pressed="false">Dining Tables</button>
+          <button type="button" class="filter-pill" data-filter="Wardrobes" aria-pressed="false">Wardrobes</button>
+          <button type="button" class="filter-pill" data-filter="Office Furniture" aria-pressed="false">Office Furniture</button>
+          <button type="button" class="filter-pill" data-filter="TV Units" aria-pressed="false">TV Units</button>
+        </div>
+
+        <div id="allProductsGrid" class="products-grid">
+          <!-- Sofas -->
+          <article class="product-card" data-name="Aurelia Linen Sectional" data-category="Sofas" data-price="₹2,850" data-image="../assets/images/sofas/aurelia-linen-sectional.jpg">
+            <div class="product-media"><img src="../assets/images/sofas/aurelia-linen-sectional.jpg" alt="Aurelia Linen Sectional Sofa"><span class="product-badge">Sofas</span></div>
+            <div class="product-body">
+              <h2 class="product-title">Aurelia Linen Sectional</h2>
+              <p class="product-description">Deep-seated L-shaped modular sofa tailored in breathable cream bouclé linen over a solid walnut base.</p>
+              <div class="product-price-row"><span class="product-price-label">Price</span><span class="product-price">₹2,850</span></div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="Verona Velvet Sofa" data-category="Sofas" data-price="₹2,190" data-image="../assets/images/sofas/verona-velvet-sofa.jpg">
+            <div class="product-media"><img src="../assets/images/sofas/verona-velvet-sofa.jpg" alt="Verona Velvet Sofa in espresso brown"><span class="product-badge">Sofas</span></div>
+            <div class="product-body">
+              <h2 class="product-title">Verona Velvet Sofa</h2>
+              <p class="product-description">Tailored espresso brown velvet 3-seater detailed with matching cylindrical bolsters and brushed brass legs.</p>
+              <div class="product-price-row"><span class="product-price-label">Price</span><span class="product-price">₹2,190</span></div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="Marlow Curved Loveseat" data-category="Sofas" data-price="₹1,740" data-image="../assets/images/sofas/marlow-curved-loveseat.jpg">
+            <div class="product-media"><img src="../assets/images/sofas/marlow-curved-loveseat.jpg" alt="Marlow Curved Loveseat in sand beige wool"><span class="product-badge">Sofas</span></div>
+            <div class="product-body">
+              <h2 class="product-title">Marlow Curved Loveseat</h2>
+              <p class="product-description">Sculptural crescent 2-seater wrapped in sand-beige wool fabric with an exposed warm oak timber silhouette.</p>
+              <div class="product-price-row"><span class="product-price-label">Price</span><span class="product-price">₹1,740</span></div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Beds -->
+          <article class="product-card" data-name="Solis Walnut Platform Bed" data-category="Beds" data-price="₹2,490" data-image="../assets/images/beds/solis-walnut-platform-bed.jpg">
+            <div class="product-media"><img src="../assets/images/beds/solis-walnut-platform-bed.jpg" alt="Solis Walnut Platform Bed"><span class="product-badge">Beds</span></div>
+            <div class="product-body">
+              <h2 class="product-title">Solis Walnut Platform Bed</h2>
+              <p class="product-description">Low-profile dark walnut platform frame featuring an integrated cream linen headboard and precision mortise joinery.</p>
+              <div class="product-price-row"><span class="product-price-label">Price</span><span class="product-price">₹2,490</span></div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="Celeste Bouclé Bed" data-category="Beds" data-price="₹2,120" data-image="../assets/images/beds/celeste-boucle-bed.jpg">
+            <div class="product-media"><img src="../assets/images/beds/celeste-boucle-bed.jpg" alt="Celeste Bouclé Wingback Bed"><span class="product-badge">Beds</span></div>
+            <div class="product-body">
+              <h2 class="product-title">Celeste Bouclé Bed</h2>
+              <p class="product-description">Softly winged headboard wrapped in oat-beige bouclé with tapered walnut legs and breathable orthopedic slats.</p>
+              <div class="product-price-row"><span class="product-price-label">Price</span><span class="product-price">₹2,120</span></div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="Kensington Walnut Suite Bed" data-category="Beds" data-price="₹2,890" data-image="../assets/images/beds/kensington-canopy-bed.jpg">
+            <div class="product-media"><img src="../assets/images/beds/kensington-canopy-bed.jpg" alt="Kensington Walnut Suite Bed"><span class="product-badge">Beds</span></div>
+            <div class="product-body">
+              <h2 class="product-title">Kensington Walnut Suite Bed</h2>
+              <p class="product-description">Architectural solid walnut bedstead with extended timber headboard paneling and tailored upholstered bench.</p>
+              <div class="product-price-row"><span class="product-price-label">Price</span><span class="product-price">₹2,890</span></div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Dining Tables -->
+          <article class="product-card" data-name="Montrose Oak Dining Table" data-category="Dining Tables" data-price="₹2,790" data-image="../assets/images/dining-tables/montrose-oak-dining-table.jpg">
+            <div class="product-media"><img src="../assets/images/dining-tables/montrose-oak-dining-table.jpg" alt="Montrose Smoked Oak Dining Table"><span class="product-badge">Dining Tables</span></div>
+            <div class="product-body">
+              <h2 class="product-title">Montrose Oak Dining Table</h2>
+              <p class="product-description">Architectural smoked oak 8-seater dining table supported by sculpted trestle legs and hand-chamfered edges.</p>
+              <div class="product-price-row"><span class="product-price-label">Price</span><span class="product-price">₹2,790</span></div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="Palazzo Round Dining Table" data-category="Dining Tables" data-price="₹3,150" data-image="../assets/images/dining-tables/palazzo-travertine-table.jpg">
+            <div class="product-media"><img src="../assets/images/dining-tables/palazzo-travertine-table.jpg" alt="Palazzo Round Dining Table"><span class="product-badge">Dining Tables</span></div>
+            <div class="product-body">
+              <h2 class="product-title">Palazzo Round Dining Table</h2>
+              <p class="product-description">Round sculpted dining table with dark reflective top poised atop a central pedestal for circular conversation.</p>
+              <div class="product-price-row"><span class="product-price-label">Price</span><span class="product-price">₹3,150</span></div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="Atelier Walnut Bench Table" data-category="Dining Tables" data-price="₹2,450" data-image="../assets/images/dining-tables/atelier-extendable-table.jpg">
+            <div class="product-media"><img src="../assets/images/dining-tables/atelier-extendable-table.jpg" alt="Atelier Walnut Dining Table and Bench"><span class="product-badge">Dining Tables</span></div>
+            <div class="product-body">
+              <h2 class="product-title">Atelier Walnut Bench Table</h2>
+              <p class="product-description">Warm solid hardwood tabletop paired with a matching tuck-under bench and airy brushed steel legs.</p>
+              <div class="product-price-row"><span class="product-price-label">Price</span><span class="product-price">₹2,450</span></div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Wardrobes -->
+          <article class="product-card" data-name="Monarch Sliding Wardrobe" data-category="Wardrobes" data-price="₹3,680" data-image="../assets/images/wardrobes/monarch-sliding-wardrobe.jpg">
+            <div class="product-media"><img src="../assets/images/wardrobes/monarch-sliding-wardrobe.jpg" alt="Monarch Sliding Walnut Wardrobe"><span class="product-badge">Wardrobes</span></div>
+            <div class="product-body">
+              <h2 class="product-title">Monarch Sliding Wardrobe</h2>
+              <p class="product-description">Floor-to-ceiling sliding wardrobe pairing fluted walnut doors, bronze glass, and silent soft-close tracks.</p>
+              <div class="product-price-row"><span class="product-price-label">Price</span><span class="product-price">₹3,680</span></div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="Elara Walk-In Closet" data-category="Wardrobes" data-price="₹4,250" data-image="../assets/images/wardrobes/elara-walkin-closet.jpg">
+            <div class="product-media"><img src="../assets/images/wardrobes/elara-walkin-closet.jpg" alt="Elara Bespoke Walk-In Closet System"><span class="product-badge">Wardrobes</span></div>
+            <div class="product-body">
+              <h2 class="product-title">Elara Walk-In Closet</h2>
+              <p class="product-description">Bespoke open dressing sanctuary with integrated warm shelf lighting, linen drawers, and brass garment rails.</p>
+              <div class="product-price-row"><span class="product-price-label">Price</span><span class="product-price">₹4,250</span></div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="Novara Glass-Front Wardrobe" data-category="Wardrobes" data-price="₹2,890" data-image="../assets/images/wardrobes/novara-hinged-armoire.jpg">
+            <div class="product-media"><img src="../assets/images/wardrobes/novara-hinged-armoire.jpg" alt="Novara Glass-Front Wardrobe"><span class="product-badge">Wardrobes</span></div>
+            <div class="product-body">
+              <h2 class="product-title">Novara Glass-Front Wardrobe</h2>
+              <p class="product-description">Architectural hinged wardrobe featuring smoked glass doors and warm illuminated interior hanging bays.</p>
+              <div class="product-price-row"><span class="product-price-label">Price</span><span class="product-price">₹2,890</span></div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Office Furniture -->
+          <article class="product-card" data-name="Sovereign Executive Desk" data-category="Office Furniture" data-price="₹1,980" data-image="../assets/images/office-furniture/sovereign-executive-desk.jpg">
+            <div class="product-media"><img src="../assets/images/office-furniture/sovereign-executive-desk.jpg" alt="Sovereign Walnut Executive Desk"><span class="product-badge">Office Furniture</span></div>
+            <div class="product-body">
+              <h2 class="product-title">Sovereign Executive Desk</h2>
+              <p class="product-description">Solid dark walnut desk featuring a saddle-leather inlay, concealed wire trough, and brushed brass accents.</p>
+              <div class="product-price-row"><span class="product-price-label">Price</span><span class="product-price">₹1,980</span></div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="Meridian Ergonomic Chair" data-category="Office Furniture" data-price="₹1,190" data-image="../assets/images/office-furniture/meridian-ergonomic-chair.jpg">
+            <div class="product-media"><img src="../assets/images/office-furniture/meridian-ergonomic-chair.jpg" alt="Meridian Leather Ergonomic Office Chair"><span class="product-badge">Office Furniture</span></div>
+            <div class="product-body">
+              <h2 class="product-title">Meridian Ergonomic Chair</h2>
+              <p class="product-description">Tailored leather executive chair with supportive lumbar contour, polished metal arms, and smooth casters.</p>
+              <div class="product-price-row"><span class="product-price-label">Price</span><span class="product-price">₹1,190</span></div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="Libretto Modular Bookcase" data-category="Office Furniture" data-price="₹1,760" data-image="../assets/images/office-furniture/libretto-modular-bookcase.jpg">
+            <div class="product-media"><img src="../assets/images/office-furniture/libretto-modular-bookcase.jpg" alt="Libretto Solid Oak Modular Bookcase"><span class="product-badge">Office Furniture</span></div>
+            <div class="product-body">
+              <h2 class="product-title">Libretto Modular Bookcase</h2>
+              <p class="product-description">Architectural solid oak library shelving with generous display cubbies and deep lower storage drawers.</p>
+              <div class="product-price-row"><span class="product-price-label">Price</span><span class="product-price">₹1,760</span></div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- TV Units -->
+          <article class="product-card" data-name="Lumina Oak Media Console" data-category="TV Units" data-price="₹1,640" data-image="../assets/images/tv-units/lumina-floating-tv-console.jpg">
+            <div class="product-media"><img src="../assets/images/tv-units/lumina-floating-tv-console.jpg" alt="Lumina Oak Media Console"><span class="product-badge">TV Units</span></div>
+            <div class="product-body">
+              <h2 class="product-title">Lumina Oak Media Console</h2>
+              <p class="product-description">Clean-lined natural oak and matte cream console featuring overhead LED shelf lighting and hidden wire bays.</p>
+              <div class="product-price-row"><span class="product-price-label">Price</span><span class="product-price">₹1,640</span></div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="Vesper Lowboard Unit" data-category="TV Units" data-price="₹1,390" data-image="../assets/images/tv-units/vesper-lowboard-unit.jpg">
+            <div class="product-media"><img src="../assets/images/tv-units/vesper-lowboard-unit.jpg" alt="Vesper Solid Oak Lowboard TV Unit"><span class="product-badge">TV Units</span></div>
+            <div class="product-body">
+              <h2 class="product-title">Vesper Lowboard Unit</h2>
+              <p class="product-description">Sunlit solid oak six-drawer media credenza with sculpted drawer fronts and tapered legs.</p>
+              <div class="product-price-row"><span class="product-price-label">Price</span><span class="product-price">₹1,390</span></div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="Linea Media Wall System" data-category="TV Units" data-price="₹3,420" data-image="../assets/images/tv-units/linea-media-wall-system.jpg">
+            <div class="product-media"><img src="../assets/images/tv-units/linea-media-wall-system.jpg" alt="Linea Dark Walnut Media Wall System"><span class="product-badge">TV Units</span></div>
+            <div class="product-body">
+              <h2 class="product-title">Linea Media Wall System</h2>
+              <p class="product-description">Full-wall dark walnut entertainment center with recessed spotlights, beveled TV frame, and four base drawers.</p>
+              <div class="product-price-row"><span class="product-price-label">Price</span><span class="product-price">₹3,420</span></div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" aria-label="FURNIVO Home">
+            <img src="../assets/images/logo/furnivo-logo-light.svg" alt="FURNIVO Logo">
+          </a>
+          <p class="footer-tagline">Design Your Space. Live Your Style.</p>
+          <p class="footer-about">
+            Architectural furniture crafted from sustainably harvested hardwoods, natural stone, and tailored European textiles.
+          </p>
+          <div class="social-links" aria-label="Social Media">
+            <a href="https://www.youtube.com/@furnivo-living" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="FURNIVO on YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/>
+              </svg>
+            </a>
+            <a href="https://www.facebook.com/furnivo.living" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="FURNIVO on Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/furnivo.living" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="FURNIVO on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../about.html">About Us</a></li>
+            <li><a href="../contact.html">Contact Us</a></li>
+            <li><a href="../login.html">User Login</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Our Products</h3>
+          <ul class="footer-links">
+            <li><a href="all-products.html">All Products</a></li>
+            <li><a href="sofas.html">Sofas</a></li>
+            <li><a href="beds.html">Beds</a></li>
+            <li><a href="dining-tables.html">Dining Tables</a></li>
+            <li><a href="wardrobes.html">Wardrobes</a></li>
+            <li><a href="office-furniture.html">Office Furniture</a></li>
+            <li><a href="tv-units.html">TV Units</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Showroom Location</h3>
+          <div class="footer-location">
+            <p><strong>FURNIVO Flagship Gallery</strong><br>418 Heritage Design Boulevard, Suite 102<br>Design District, Metro City 560001</p>
+            <p><strong>Showroom Hours</strong><br>Mon &ndash; Sat: 10:00 AM &ndash; 8:00 PM<br>Sunday: 11:00 AM &ndash; 6:00 PM</p>
+            <p><strong>Concierge</strong><br><span aria-hidden="true">&#128231;</span> <a href="mailto:jabakingson17@gmail.com">jabakingson17@gmail.com</a><br><span aria-hidden="true">&#128222;</span> <a href="tel:8760114592">8760114592</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 FURNIVO. All rights reserved.</p>
+        <p>Design Your Space. Live Your Style.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/navigation.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>

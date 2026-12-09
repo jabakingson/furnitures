@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | FURNIVO — Design Your Space. Live Your Style.</title>
+  <meta name="description" content="FURNIVO User Login frontend portal interface.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo/furnivo-icon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body class="login-page">
+  <main class="login-main">
+    <div class="login-shell">
+      <!-- Brand Story Aside -->
+      <aside class="login-aside">
+        <div>
+          <div class="login-aside-logo">
+            <img src="assets/images/logo/furnivo-logo-light.svg" alt="FURNIVO Logo">
+          </div>
+          <h1>Welcome Back to Your Living Studio</h1>
+          <p>
+            Manage saved furniture collections and review your showroom consultation notes.
+          </p>
+        </div>
+
+        <div class="login-aside-quote">
+          <strong>&ldquo;Design Your Space. Live Your Style.&rdquo;</strong>
+          <span>Crafted for timeless comfort and refined architectural living.</span>
+        </div>
+      </aside>
+
+      <!-- Login Panel -->
+      <section class="login-panel" aria-label="Account Sign In">
+        <div class="login-header">
+          <h2 id="loginRoleHeading">User Login</h2>
+          <p id="loginRoleSubtext">Sign in with your Gmail address and password to view saved furniture moodboards.</p>
+        </div>
+
+        <div id="activeSessionBanner" class="active-session-banner" hidden>
+          <div class="active-session-info">
+            <span class="active-session-label">Signed in as</span>
+            <strong id="activeSessionName"></strong>
+          </div>
+          <button type="button" id="activeSessionLogout" class="active-session-logout">Logout</button>
+        </div>
+
+        <form id="loginForm" class="login-form" novalidate>
+          <div class="form-group">
+            <label for="loginName" id="loginNameLabel" class="form-label">Your Name <span class="optional-hint">(optional)</span></label>
+            <input
+              type="text"
+              id="loginName"
+              name="name"
+              class="form-control"
+              placeholder="Enter your name"
+              autocomplete="name"
+            >
+            <span class="field-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="loginIdentifier" id="loginIdentifierLabel" class="form-label">Gmail / Email</label>
+            <input
+              type="email"
+              id="loginIdentifier"
+              name="identifier"
+              class="form-control"
+              placeholder="yourname@gmail.com"
+              autocomplete="username"
+              required
+            >
+            <span class="field-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="loginPassword" class="form-label">Password</label>
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="loginPassword"
+                name="password"
+                class="form-control"
+                placeholder="Password (numbers &amp; symbols allowed)"
+                autocomplete="current-password"
+                required
+              >
+              <button
+                type="button"
+                id="togglePasswordBtn"
+                class="password-toggle"
+                aria-label="Toggle password visibility"
+                aria-pressed="false"
+              >
+                <span id="togglePasswordText">Show</span>
+              </button>
+            </div>
+            <span class="field-error" aria-live="polite"></span>
+          </div>
+
+          <div class="login-meta-row">
+            <span class="static-note">Static frontend UI only</span>
+            <button type="button" id="forgotPasswordBtn" class="forgot-link">Forgot Password?</button>
+          </div>
+
+          <button type="submit" class="btn btn--primary" style="width: 100%;">
+            Login
+          </button>
+
+          <div id="loginFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+
+        <div class="login-back-row">
+          <a href="index.html" class="back-home-link">
+            <span aria-hidden="true">&larr;</span>
+            <span>Back to Home</span>
+          </a>
+          <span class="static-note">No live authentication backend connected</span>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/login.js"></script>
+</body>
+</html>

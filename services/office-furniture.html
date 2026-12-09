@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Office Furniture | FURNIVO — Design Your Space. Live Your Style.</title>
+  <meta name="description" content="Explore FURNIVO's luxury home office desks, ergonomic leather seating, and architectural modular bookcases.">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo/furnivo-icon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="../index.html" class="brand-logo" aria-label="FURNIVO Home">
+        <img src="../assets/images/logo/furnivo-logo.svg" alt="FURNIVO Logo">
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="primaryNav" class="nav-menu" aria-label="Primary Navigation">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../about.html" class="nav-link">About Us</a>
+
+        <div class="nav-item nav-item--dropdown">
+          <button
+            type="button"
+            class="nav-link services-toggle is-active"
+            aria-expanded="false"
+            aria-haspopup="true"
+            aria-controls="servicesDropdown"
+          >
+            <span>Products</span>
+            <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <ul id="servicesDropdown" class="dropdown-menu" role="menu">
+            <li role="none">
+              <a href="sofas.html" class="dropdown-item" role="menuitem">
+                <img src="../assets/images/sofas/aurelia-linen-sectional.jpg" alt="Sofas">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Sofas</strong>
+                  <span class="dropdown-item-desc">Sectionals, velvet sofas &amp; loveseats</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="beds.html" class="dropdown-item" role="menuitem">
+                <img src="../assets/images/beds/solis-walnut-platform-bed.jpg" alt="Beds">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Beds</strong>
+                  <span class="dropdown-item-desc">Walnut platforms &amp; bouclé suites</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="dining-tables.html" class="dropdown-item" role="menuitem">
+                <img src="../assets/images/dining-tables/palazzo-travertine-table.jpg" alt="Dining Tables">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Dining Tables</strong>
+                  <span class="dropdown-item-desc">Smoked oak &amp; stone dining sets</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="wardrobes.html" class="dropdown-item" role="menuitem">
+                <img src="../assets/images/wardrobes/monarch-sliding-wardrobe.jpg" alt="Wardrobes">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Wardrobes</strong>
+                  <span class="dropdown-item-desc">Sliding doors &amp; walk-in closets</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="office-furniture.html" class="dropdown-item is-active" role="menuitem">
+                <img src="../assets/images/office-furniture/sovereign-executive-desk.jpg" alt="Office Furniture">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Office Furniture</strong>
+                  <span class="dropdown-item-desc">Executive desks &amp; ergonomic chairs</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="tv-units.html" class="dropdown-item" role="menuitem">
+                <img src="../assets/images/tv-units/lumina-floating-tv-console.jpg" alt="TV Units">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">TV Units</strong>
+                  <span class="dropdown-item-desc">Floating consoles &amp; media walls</span>
+                </span>
+              </a>
+            </li>
+            <li class="dropdown-bottom-row" role="none">
+              <a href="all-products.html" class="dropdown-all-banner" role="menuitem">
+                <strong>All Products</strong>
+                <span>Browse our complete furniture collection across every room, wood finish, and upholstery.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <a href="../contact.html" class="nav-link">Contact Us</a>
+                <button type="button" class="cart-trigger" aria-label="Open shopping cart" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+            <path d="M3 6h18"></path>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-label">Cart</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a href="../login.html" class="nav-link nav-link--login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Products</span>
+          <span aria-hidden="true">/</span>
+          <span>Office Furniture</span>
+        </nav>
+        <h1 class="page-banner-title">Office Furniture</h1>
+        <p class="page-banner-subtitle">
+          Calm, focused workspace pieces crafted to bring residential warmth and ergonomic poise to executive offices and private home studies.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="products-grid">
+          <article
+            class="product-card"
+            data-name="Sovereign Executive Desk"
+            data-category="Office Furniture"
+            data-price="₹1,980"
+            data-image="../assets/images/office-furniture/sovereign-executive-desk.jpg"
+            data-description="Statement writing and executive desk in dark American walnut featuring a saddle-leather blotter inlay, soft-close drawers, and brushed brass cable pass-through."
+            data-dimensions="180 × 82 × 75 cm"
+            data-material="Solid American walnut, full-grain leather inlay, brushed brass"
+            data-warranty="10-Year Structural Frame Warranty"
+            data-enquiry-url="../contact.html?category=Office%20Furniture&amp;product=Sovereign%20Executive%20Desk"
+          >
+            <div class="product-media">
+              <img src="../assets/images/office-furniture/sovereign-executive-desk.jpg" alt="Sovereign Walnut Executive Desk">
+              <span class="product-badge">Executive Desk</span>
+            </div>
+            <div class="product-body">
+              <h2 class="product-title">Sovereign Executive Desk</h2>
+              <p class="product-description">
+                Solid dark walnut desk featuring a saddle-leather inlay, concealed wire trough, and brushed brass accents.
+              </p>
+              <div class="product-price-row">
+                <span class="product-price-label">Price</span>
+                <span class="product-price">₹1,980</span>
+              </div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="product-card"
+            data-name="Meridian Ergonomic Chair"
+            data-category="Office Furniture"
+            data-price="₹1,190"
+            data-image="../assets/images/office-furniture/meridian-ergonomic-chair.jpg"
+            data-description="Sculpted executive study chair uniting tailored leather upholstery, ergonomic lumbar support, and polished five-star swivel base."
+            data-dimensions="68 × 66 × 108–116 cm"
+            data-material="Full-grain leather upholstery, brushed steel frame, quiet casters"
+            data-warranty="10-Year Mechanism &amp; Frame Warranty"
+            data-enquiry-url="../contact.html?category=Office%20Furniture&amp;product=Meridian%20Ergonomic%20Chair"
+          >
+            <div class="product-media">
+              <img src="../assets/images/office-furniture/meridian-ergonomic-chair.jpg" alt="Meridian Leather Ergonomic Office Chair">
+              <span class="product-badge">Ergonomic</span>
+            </div>
+            <div class="product-body">
+              <h2 class="product-title">Meridian Ergonomic Chair</h2>
+              <p class="product-description">
+                Tailored leather executive chair with supportive lumbar contour, polished metal arms, and smooth casters.
+              </p>
+              <div class="product-price-row">
+                <span class="product-price-label">Price</span>
+                <span class="product-price">₹1,190</span>
+              </div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="product-card"
+            data-name="Libretto Modular Bookcase"
+            data-category="Office Furniture"
+            data-price="₹1,760"
+            data-image="../assets/images/office-furniture/libretto-modular-bookcase.jpg"
+            data-description="Architectural floor-to-ceiling shelving and lower archive drawer system crafted in solid natural oak for curated libraries and studios."
+            data-dimensions="220 × 40 × 220 cm"
+            data-material="Solid natural oak shelving, deep archive drawers, brushed pulls"
+            data-warranty="10-Year Structural Frame Warranty"
+            data-enquiry-url="../contact.html?category=Office%20Furniture&amp;product=Libretto%20Modular%20Bookcase"
+          >
+            <div class="product-media">
+              <img src="../assets/images/office-furniture/libretto-modular-bookcase.jpg" alt="Libretto Solid Oak Modular Bookcase">
+              <span class="product-badge">Shelving</span>
+            </div>
+            <div class="product-body">
+              <h2 class="product-title">Libretto Modular Bookcase</h2>
+              <p class="product-description">
+                Architectural solid oak library shelving with generous display cubbies and deep lower storage drawers.
+              </p>
+              <div class="product-price-row">
+                <span class="product-price-label">Price</span>
+                <span class="product-price">₹1,760</span>
+              </div>
+              <div class="product-actions">
+                <button type="button" class="btn btn--outline btn--sm js-add-to-cart">Add to Cart</button>
+                <button type="button" class="btn btn--gold btn--sm js-view-details">View Details</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" aria-label="FURNIVO Home">
+            <img src="../assets/images/logo/furnivo-logo-light.svg" alt="FURNIVO Logo">
+          </a>
+          <p class="footer-tagline">Design Your Space. Live Your Style.</p>
+          <p class="footer-about">
+            Architectural furniture crafted from sustainably harvested hardwoods, natural stone, and tailored European textiles.
+          </p>
+          <div class="social-links" aria-label="Social Media">
+            <a href="https://www.youtube.com/@furnivo-living" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="FURNIVO on YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/>
+              </svg>
+            </a>
+            <a href="https://www.facebook.com/furnivo.living" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="FURNIVO on Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/furnivo.living" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="FURNIVO on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../about.html">About Us</a></li>
+            <li><a href="../contact.html">Contact Us</a></li>
+            <li><a href="../login.html">User Login</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Our Products</h3>
+          <ul class="footer-links">
+            <li><a href="all-products.html">All Products</a></li>
+            <li><a href="sofas.html">Sofas</a></li>
+            <li><a href="beds.html">Beds</a></li>
+            <li><a href="dining-tables.html">Dining Tables</a></li>
+            <li><a href="wardrobes.html">Wardrobes</a></li>
+            <li><a href="office-furniture.html">Office Furniture</a></li>
+            <li><a href="tv-units.html">TV Units</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Showroom Location</h3>
+          <div class="footer-location">
+            <p><strong>FURNIVO Flagship Gallery</strong><br>418 Heritage Design Boulevard, Suite 102<br>Design District, Metro City 560001</p>
+            <p><strong>Showroom Hours</strong><br>Mon &ndash; Sat: 10:00 AM &ndash; 8:00 PM<br>Sunday: 11:00 AM &ndash; 6:00 PM</p>
+            <p><strong>Concierge</strong><br><span aria-hidden="true">&#128231;</span> <a href="mailto:jabakingson17@gmail.com">jabakingson17@gmail.com</a><br><span aria-hidden="true">&#128222;</span> <a href="tel:8760114592">8760114592</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 FURNIVO. All rights reserved.</p>
+        <p>Design Your Space. Live Your Style.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/navigation.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>

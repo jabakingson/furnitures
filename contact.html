@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | FURNIVO — Design Your Space. Live Your Style.</title>
+  <meta name="description" content="Submit a furniture enquiry to FURNIVO and connect directly via WhatsApp for bespoke sizing, finishes, and showroom consultations.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo/furnivo-icon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" aria-label="FURNIVO Home">
+        <img src="assets/images/logo/furnivo-logo.svg" alt="FURNIVO Logo">
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="primaryNav" class="nav-menu" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+
+        <div class="nav-item nav-item--dropdown">
+          <button
+            type="button"
+            class="nav-link services-toggle"
+            aria-expanded="false"
+            aria-haspopup="true"
+            aria-controls="servicesDropdown"
+          >
+            <span>Products</span>
+            <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <ul id="servicesDropdown" class="dropdown-menu" role="menu">
+            <li role="none">
+              <a href="services/sofas.html" class="dropdown-item" role="menuitem">
+                <img src="assets/images/sofas/aurelia-linen-sectional.jpg" alt="Sofas">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Sofas</strong>
+                  <span class="dropdown-item-desc">Sectionals, velvet sofas &amp; loveseats</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="services/beds.html" class="dropdown-item" role="menuitem">
+                <img src="assets/images/beds/solis-walnut-platform-bed.jpg" alt="Beds">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Beds</strong>
+                  <span class="dropdown-item-desc">Walnut platforms &amp; bouclé suites</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="services/dining-tables.html" class="dropdown-item" role="menuitem">
+                <img src="assets/images/dining-tables/palazzo-travertine-table.jpg" alt="Dining Tables">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Dining Tables</strong>
+                  <span class="dropdown-item-desc">Smoked oak &amp; stone dining sets</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="services/wardrobes.html" class="dropdown-item" role="menuitem">
+                <img src="assets/images/wardrobes/monarch-sliding-wardrobe.jpg" alt="Wardrobes">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Wardrobes</strong>
+                  <span class="dropdown-item-desc">Sliding doors &amp; walk-in closets</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="services/office-furniture.html" class="dropdown-item" role="menuitem">
+                <img src="assets/images/office-furniture/sovereign-executive-desk.jpg" alt="Office Furniture">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">Office Furniture</strong>
+                  <span class="dropdown-item-desc">Executive desks &amp; ergonomic chairs</span>
+                </span>
+              </a>
+            </li>
+            <li role="none">
+              <a href="services/tv-units.html" class="dropdown-item" role="menuitem">
+                <img src="assets/images/tv-units/lumina-floating-tv-console.jpg" alt="TV Units">
+                <span class="dropdown-item-content">
+                  <strong class="dropdown-item-title">TV Units</strong>
+                  <span class="dropdown-item-desc">Floating consoles &amp; media walls</span>
+                </span>
+              </a>
+            </li>
+            <li class="dropdown-bottom-row" role="none">
+              <a href="services/all-products.html" class="dropdown-all-banner" role="menuitem">
+                <strong>All Products</strong>
+                <span>Browse our complete furniture collection across every room, wood finish, and upholstery.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <a href="contact.html" class="nav-link is-active">Contact Us</a>
+                <button type="button" class="cart-trigger" aria-label="Open shopping cart" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+            <path d="M3 6h18"></path>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-label">Cart</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a href="login.html" class="nav-link nav-link--login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Contact Us</span>
+        </nav>
+        <h1 class="page-banner-title">Contact &amp; Product Enquiry</h1>
+        <p class="page-banner-subtitle">
+          Speak directly with a FURNIVO design consultant. Complete your enquiry below to prepare an instant WhatsApp message for our showroom team.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+      <div class="container contact-layout">
+        <!-- Showroom Information -->
+        <aside class="contact-info-panel">
+          <h2>Visit Our Showroom</h2>
+          <p>
+            Experience our timber finishes, Italian fabrics, and full-scale room installations in person or request remote swatches.
+          </p>
+
+          <div class="contact-details-list">
+            <div class="contact-detail-item">
+              <strong>Flagship Address</strong>
+              <span>418 Heritage Design Boulevard, Suite 102<br>Design District, Metro City 560001</span>
+            </div>
+            <div class="contact-detail-item">
+              <strong>Opening Hours</strong>
+              <span>Monday &ndash; Saturday: 10:00 AM &ndash; 8:00 PM<br>Sunday: 11:00 AM &ndash; 6:00 PM</span>
+            </div>
+            <div class="contact-detail-item">
+              <strong>Email &amp; Concierge</strong>
+              <span><a href="mailto:jabakingson17@gmail.com">jabakingson17@gmail.com</a><br><a href="tel:8760114592">8760114592</a></span>
+            </div>
+          </div>
+
+          <div class="whatsapp-note">
+            <strong>How WhatsApp Enquiry Works:</strong><br>
+            After validating your details, clicking Submit opens WhatsApp in a new tab with your pre-filled enquiry message so you can review and send it directly.
+          </div>
+        </aside>
+
+        <!-- Enquiry Form -->
+        <div class="contact-form-card">
+          <div style="margin-bottom: 24px;">
+            <span class="eyebrow">Direct Enquiry</span>
+            <h2 class="section-heading" style="font-size: 2.1rem; margin-bottom: 6px;">Send a WhatsApp Enquiry</h2>
+            <p class="section-lead" style="font-size: 0.94rem;">
+              All fields marked with * are required before opening WhatsApp.
+            </p>
+          </div>
+
+          <form id="enquiryForm" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="customerName" class="form-label">Customer Name <span>*</span></label>
+                <input
+                  type="text"
+                  id="customerName"
+                  name="customerName"
+                  class="form-control"
+                  placeholder="Enter your full name"
+                  required
+                >
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="customerEmail" class="form-label">Email Address <span>*</span></label>
+                <input
+                  type="email"
+                  id="customerEmail"
+                  name="customerEmail"
+                  class="form-control"
+                  placeholder="name@example.com"
+                  required
+                >
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="customerMobile" class="form-label">Mobile Number <span>*</span></label>
+                <input
+                  type="tel"
+                  id="customerMobile"
+                  name="customerMobile"
+                  class="form-control"
+                  placeholder="+1 555 234 5678"
+                  required
+                >
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="furnitureCategory" class="form-label">Furniture Category <span>*</span></label>
+                <select id="furnitureCategory" name="furnitureCategory" class="form-control" required>
+                  <option value="">Select a furniture category</option>
+                  <option value="Sofas">Sofas</option>
+                  <option value="Beds">Beds</option>
+                  <option value="Dining Tables">Dining Tables</option>
+                  <option value="Wardrobes">Wardrobes</option>
+                  <option value="Office Furniture">Office Furniture</option>
+                  <option value="TV Units">TV Units</option>
+                </select>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label for="customerMessage" class="form-label">Message <span>*</span></label>
+                <textarea
+                  id="customerMessage"
+                  name="customerMessage"
+                  class="form-control"
+                  placeholder="Tell us about the product, preferred finish, dimensions, or delivery timeline..."
+                  required
+                ></textarea>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group form-group--full">
+                <button type="submit" class="btn btn--primary" style="width: 100%;">
+                  Continue to WhatsApp Enquiry
+                </button>
+              </div>
+            </div>
+
+            <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" aria-label="FURNIVO Home">
+            <img src="assets/images/logo/furnivo-logo-light.svg" alt="FURNIVO Logo">
+          </a>
+          <p class="footer-tagline">Design Your Space. Live Your Style.</p>
+          <p class="footer-about">
+            Architectural furniture crafted from sustainably harvested hardwoods, natural stone, and tailored European textiles.
+          </p>
+          <div class="social-links" aria-label="Social Media">
+            <a href="https://www.youtube.com/@furnivo-living" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="FURNIVO on YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/>
+              </svg>
+            </a>
+            <a href="https://www.facebook.com/furnivo.living" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="FURNIVO on Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/furnivo.living" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="FURNIVO on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="login.html">User Login</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Our Products</h3>
+          <ul class="footer-links">
+            <li><a href="services/all-products.html">All Products</a></li>
+            <li><a href="services/sofas.html">Sofas</a></li>
+            <li><a href="services/beds.html">Beds</a></li>
+            <li><a href="services/dining-tables.html">Dining Tables</a></li>
+            <li><a href="services/wardrobes.html">Wardrobes</a></li>
+            <li><a href="services/office-furniture.html">Office Furniture</a></li>
+            <li><a href="services/tv-units.html">TV Units</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Showroom Location</h3>
+          <div class="footer-location">
+            <p><strong>FURNIVO Flagship Gallery</strong><br>418 Heritage Design Boulevard, Suite 102<br>Design District, Metro City 560001</p>
+            <p><strong>Showroom Hours</strong><br>Mon &ndash; Sat: 10:00 AM &ndash; 8:00 PM<br>Sunday: 11:00 AM &ndash; 6:00 PM</p>
+            <p><strong>Concierge</strong><br><span aria-hidden="true">&#128231;</span> <a href="mailto:jabakingson17@gmail.com">jabakingson17@gmail.com</a><br><span aria-hidden="true">&#128222;</span> <a href="tel:8760114592">8760114592</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 FURNIVO. All rights reserved.</p>
+        <p>Design Your Space. Live Your Style.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
